@@ -1,6 +1,14 @@
 # Disable Blur
 ro.surface_flinger.supports_background_blur                u:object_r:disable_blur_prop:s0
 
+# Halcyon UI & low-end device props
+ro.halcyon.device.large                                    u:object_r:halcyon_ui_prop:s0 exact bool
+ro.halcyon.device.lowend                                   u:object_r:halcyon_ui_prop:s0 exact bool
+ro.config.scene_container                                  u:object_r:halcyon_ui_prop:s0 exact bool
+persist.sys.scene_container                                u:object_r:halcyon_ui_prop:s0 exact bool
+ro.config.dual_shade                                       u:object_r:halcyon_ui_prop:s0 exact bool
+persist.sys.dual_shade                                     u:object_r:halcyon_ui_prop:s0 exact bool
+
 # Play Integrity staging props and the DroidGuard overrides built from them
 persist.sys.pif.                       u:object_r:pif_prop:s0
 ro.appcompat_override.                 u:object_r:pif_prop:s0
